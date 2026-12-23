@@ -1,54 +1,23 @@
-# Zobayer Portfolio
+# Zobayer Hasan — two portfolio concepts
 
-A personal portfolio website for showcasing Zobayer's profile, skills, projects, and professional experience.
+A Next.js 14 + TypeScript portfolio starter with two visual directions inspired by the two generated concepts.
 
-## Features
-
-- Personal introduction and biography
-- Skills and areas of expertise
-- Project and work samples
-- Professional experience
-- Contact information
-
-## Getting Started
-
-Open `index.html` in a browser, or serve the project locally with a static server:
-
+## Run locally
 ```bash
-python3 -m http.server 8000
+npm install
+npm run dev
 ```
+Open:
+- `http://localhost:3000` — choose a design
+- `http://localhost:3000/version-1` — electric developer layout (concept 1)
+- `http://localhost:3000/version-2` — cyber profile layout (concept 2)
 
-Then visit `http://localhost:8000`.
+## Personal links
+Open `components/Portfolio.tsx` and edit the `socialLinks` array near the top. Replace each `href: "#"` with the real URL for GitHub, Instagram, LinkedIn, or another profile. Also replace `mailto:hello@example.com` with the email address you want to publish. The exact social URLs were not visible in the supplied reference images or available chat context, so placeholders are used rather than invented links.
 
-## Project Structure
+## Photos
+- `public/images/zobayer-hasan.png` is your uploaded portrait.
+- `public/references/concept-1.png` and `concept-2.png` are included as design references and are shown on the home chooser page.
 
-Update this section as the project grows. A typical static portfolio structure looks like this:
-
-```text
-.
-├── README.md
-├── index.html
-├── styles/
-│   └── main.css
-└── scripts/
-    └── main.js
-```
-
-## Deployment
-
-The portfolio can be deployed on GitHub Pages or any static hosting provider.
-
-For GitHub Pages:
-
-1. Push the project to a GitHub repository.
-2. Open **Settings > Pages**.
-3. Select the branch and folder containing the site.
-4. Save and wait for GitHub to publish the site.
-
-## Contributing
-
-Contributions and suggestions are welcome. Open an issue or submit a pull request with proposed improvements.
-
-## License
-
-Add a license that describes how others may use this project.
+## Customize
+Update the text, skill list, interest list, colors, and links in `components/Portfolio.tsx` and `app/globals.css`.
